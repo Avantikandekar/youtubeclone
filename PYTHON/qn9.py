@@ -1,0 +1,5 @@
+print("Enter your name")
+name = input()
+print("Enter your age")
+age = int(input())
+print("hello",name,"you will be",age+1,"years old next year")
